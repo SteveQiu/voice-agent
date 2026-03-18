@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Voice Agent - AI Chat</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <div class="container">
+        <header>
+            <h1>🎤 Voice Agent</h1>
+            <p class="subtitle">Press the button and talk to AI</p>
+        </header>
+
+        <div class="status-bar">
+            <span id="status" class="status">Ready</span>
+            <span id="connection-status" class="connection">Checking LM Studio...</span>
+        </div>
+
+        <div class="chat-container" id="chat-container">
+            <div class="welcome-message">
+                <p>👋 Welcome! Click the microphone button and start speaking.</p>
+                <p>The AI will listen, think, and respond with voice.</p>
+            </div>
+        </div>
+
+        <div class="controls">
+            <button id="voice-btn" class="voice-button" title="Press to talk">
+                <span class="mic-icon">🎤</span>
+                <span class="btn-text">Press to Talk</span>
+            </button>
+            <button id="stop-btn" class="stop-button" title="Stop speaking" disabled>
+                <span>⏹️ Stop</span>
+            </button>
+        </div>
+
+        <div class="settings">
+            <label for="voice-select">Voice:</label>
+            <select id="voice-select"></select>
+            <label for="rate-slider">Speed:</label>
+            <input type="range" id="rate-slider" min="0.5" max="2" step="0.1" value="1">
+            <span id="rate-value">1.0x</span>
+        </div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+
+</html>
